@@ -1,0 +1,58 @@
+body{
+    background-color: rgb(255, 255, 255);
+    font-size: 20px;
+}
+
+#menu{
+    background-color: rgb(205, 178, 0);
+}
+
+.item_menu{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+#contenedor{
+    margin-left: 80px; 
+    margin-right: 80px; 
+    margin-top: 40px; 
+}
+
+.menu_inline{
+    display: inline; 
+    padding-left: 50px;
+}
+
+.titulo{
+    color: black;
+    background-color: rgb(183, 153, 82);
+    text-align: center;
+    font-size: 40px;
+}
+
+.subtitulos{
+    font-size: 35px;
+    
+}
+
+#imagen1{
+    text-align: center;
+}
+
+.pug_filos {
+  width: 150px;
+  padding-bottom: 1em;
+}
+
+.tabla-ejemplo {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse; /* Une los bordes */
+  text-align: center;
+  background-color: #fff;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+s
+
